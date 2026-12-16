@@ -1,5 +1,7 @@
 # Nostra GPU miner
 
+> **Not released.** Nostra's mainnet moves to RandomX proof of work with node 1.1.0, which is built for ordinary processors, so this GPU miner for the current scrypt proof of work will not be released. The code stays here as a reference. To mine Nostra, see https://nostra.sh/miner.
+
 Mine Nostra coins on your NVIDIA graphics card, through your own Nostra node.
 
 - Open source, MIT licence. No account, no pool, no fee, no hidden address.
