@@ -248,6 +248,9 @@ cat dist/SHA256SUMS
   node tools/check_node.mjs card.txt
   ```
 
+  In Windows PowerShell write the first line as `node tools/mainnet_headers.mjs | Out-File -Encoding ascii mainnet.txt`
+  (there `>` writes UTF-16, which `verify` can't read), and start the miner as `.\nostra-gpu-miner.exe`.
+
   Before the first release it gave 0 differences for all 2,654 blocks then on the chain (16 Dec).
 
 ## Not included yet
