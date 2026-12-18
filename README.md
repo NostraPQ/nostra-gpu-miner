@@ -11,7 +11,7 @@ Mine Nostra coins on your NVIDIA graphics card, through your own Nostra node.
 Nostra's mining is scrypt with 4 MB per try (N = 4096, r = 8). A graphics card does many tries at once, so one card is
 worth many processors. See [What it means for the network](#what-it-means-for-the-network) before you start.
 
-**Use the GPU you already have. Don't buy or rent GPUs for this: a switch to RandomX, a mining algorithm built for ordinary processors, is planned for the next node release, and from that switch this miner can't mine mainnet blocks. The release and the switch block are announced first.**
+**Use the GPU you already have. Don't buy or rent GPUs for this: node 1.1.0 and later switch the mainnet to RandomX, a mining algorithm built for ordinary processors, at block 17,180, and from that switch this miner can't mine mainnet blocks. The release and the switch block are announced first.**
 
 **Mining makes your card hot**, for as long as it runs. The miner has a heat limit, on by default: above 83 °C the card
 rests between batches. See [Heat](#heat-power-laptops).
@@ -190,7 +190,7 @@ Mining while you play a game slows both.
   processor. "Mining runs on a processor" stays true; finding blocks on one gets rarer as cards join.
 - **Everyone gets the same tool.** A few strong miners already use faster software of their own. This one is public,
   free and checked, so anyone with a gaming card can take part on equal terms.
-- **Nostra moves from scrypt to RandomX.** Graphics cards are poor at RandomX, and this miner does scrypt only. Use the GPU you already have. Don't buy or rent GPUs for this: a switch to RandomX, a mining algorithm built for ordinary processors, is planned for the next node release, and from that switch this miner can't mine mainnet blocks. The release and the switch block are announced first.
+- **Nostra moves from scrypt to RandomX.** Graphics cards are poor at RandomX, and this miner does scrypt only. Use the GPU you already have. Don't buy or rent GPUs for this: node 1.1.0 and later switch the mainnet to RandomX, a mining algorithm built for ordinary processors, at block 17,180, and from that switch this miner can't mine mainnet blocks. The release and the switch block are announced first.
 
 ## Build it yourself
 
